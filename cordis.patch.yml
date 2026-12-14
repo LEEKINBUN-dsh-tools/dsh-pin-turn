@@ -1,0 +1,2 @@
+# 自挂载：装入 profile 后由本包自己把行插进组合（PITFALLS #3、RULES C3）。
+- insert: [{id: pin-turn, name: dsh-pin-turn}]
